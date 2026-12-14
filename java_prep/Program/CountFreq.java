@@ -4,7 +4,7 @@ import java.util.HashMap;
 
 public class CountFreq {
     public static void main(String[] args) {
-//count freq
+//count freq program
         String[] values = {"ball", "bat", "ball", "gun", "pipe"};
 
         HashMap<String,Integer> word=new HashMap<>();
