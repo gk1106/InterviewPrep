@@ -14,16 +14,16 @@ public class DupElement {
 //                    Collectors.counting()
 //            ));
 //
-//      List<Integer> result=duplicateNumber.entrySet().stream()
-//                      .filter(n->n.getValue()>1)
-//              .map(n->n.getKey())
-//                      .collect(Collectors.toList());
+      List<Integer> result=duplicateNumber.entrySet().stream()
+                      .filter(n->n.getValue()>1)
+              .map(n->n.getKey())
+                      .collect(Collectors.toList());
 
-        Set<Integer> set=new TreeSet<>();
-
-        List<Integer> result=nums.stream()
-                        .filter(n->!set.add(n))
-                                .collect(Collectors.toList());
+//        Set<Integer> set=new TreeSet<>();
+//
+//        List<Integer> result=nums.stream()
+//                        .filter(n->!set.add(n))
+//                                .collect(Collectors.toList());
   System.out.println(result);
     }
 }
