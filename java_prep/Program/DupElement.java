@@ -8,11 +8,11 @@ public class DupElement {
     List<Integer> nums=List.of(1, 2, 3, 2, 4, 5, 1);
 
 
-//  Map<Integer,Long> duplicateNumber=nums.stream()
-//            .collect(Collectors.groupingBy(
-//                    n->n,
-//                    Collectors.counting()
-//            ));
+  Map<Integer,Long> duplicateNumber=nums.stream()
+            .collect(Collectors.groupingBy(
+                    n->n,
+                    Collectors.counting()
+            ));
 //
       List<Integer> result=duplicateNumber.entrySet().stream()
                       .filter(n->n.getValue()>1)
